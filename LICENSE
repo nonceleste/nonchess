@@ -1,0 +1,19 @@
+Copyright (c) 2026 NonChess (nonceleste). All rights reserved.
+
+This license covers the original NonChess application code, UI, branding,
+and documentation. No permission is granted to copy, redistribute, modify,
+or republish the NonChess source code or application binaries without prior
+written permission from the copyright holder, except as required by the
+licenses of third-party open-source components listed in
+THIRD_PARTY_NOTICES.md.
+
+Third-Party Components Notice:
+NonChess includes open-source components that remain governed solely by
+their own upstream licenses (including Stockfish 18 Lite under GPL-3.0,
+cburnett chess pieces under GPL v2+ / CC BY-SA 3.0, and AndroidX /
+Jetpack Compose libraries under Apache-2.0). See THIRD_PARTY_NOTICES.md
+for full attribution and upstream source locations.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
